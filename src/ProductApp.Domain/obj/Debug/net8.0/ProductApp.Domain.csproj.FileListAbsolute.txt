@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\bin\Debug\net8.0\ProductApp.Domain.deps.json
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\bin\Debug\net8.0\ProductApp.Domain.dll
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\bin\Debug\net8.0\ProductApp.Domain.pdb
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\obj\Debug\net8.0\ProductApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\obj\Debug\net8.0\ProductApp.Domain.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\obj\Debug\net8.0\ProductApp.Domain.AssemblyInfo.cs
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\obj\Debug\net8.0\ProductApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\obj\Debug\net8.0\ProductApp.Domain.dll
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\obj\Debug\net8.0\refint\ProductApp.Domain.dll
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\obj\Debug\net8.0\ProductApp.Domain.pdb
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Domain\obj\Debug\net8.0\ref\ProductApp.Domain.dll

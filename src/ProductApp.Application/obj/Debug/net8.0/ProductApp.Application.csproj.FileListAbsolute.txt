@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\bin\Debug\net8.0\ProductApp.Application.deps.json
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\bin\Debug\net8.0\ProductApp.Application.dll
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\bin\Debug\net8.0\ProductApp.Application.pdb
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\bin\Debug\net8.0\ProductApp.Domain.dll
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\bin\Debug\net8.0\ProductApp.Domain.pdb
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\obj\Debug\net8.0\ProductApp.Application.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\obj\Debug\net8.0\ProductApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\obj\Debug\net8.0\ProductApp.Application.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\obj\Debug\net8.0\ProductApp.Application.AssemblyInfo.cs
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\obj\Debug\net8.0\ProductApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\obj\Debug\net8.0\ProductA.2FD14B52.Up2Date
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\obj\Debug\net8.0\ProductApp.Application.dll
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\obj\Debug\net8.0\refint\ProductApp.Application.dll
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\obj\Debug\net8.0\ProductApp.Application.pdb
+C:\Users\User\Desktop\PC1 NET\src\ProductApp.Application\obj\Debug\net8.0\ref\ProductApp.Application.dll
